@@ -1,6 +1,6 @@
 # Supermarket (Java, OOP + JavaFX)
 
-A small supermarket app built to practise object-oriented design and the MVC pattern. Users pick products from three categories, add them to a cart, and check out, with a JavaFX GUI or a console interface.
+A small supermarket app built to practise object-oriented design and the MVC pattern. Users pick products from three categories, and add them to a cart that keeps a running total, using a JavaFX GUI or a console interface.
 
 ## Features
 - Three product types (grocery, dairy, beverage) with type-specific attributes such as fat type and sugar level
